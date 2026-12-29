@@ -54,3 +54,9 @@ magento-module-amre-arcade/
 ├── LICENSE
 ├── README.md
 └── registration.php
+```
+
+## Licensing & Legal Status
+This module operates under the **Eckohaus Proprietary Software License**.
+
+> **Legal Notice:** Structural arrangements and architectural schemas for this repository are associated with formal software code registration filings with the **U.S. Copyright Office (USCO)**. Public visibility is maintained for ecosystem transparency. Unauthorized redistribution, replication, or commercial deployment is prohibited; see `LICENSE` for full terms.
